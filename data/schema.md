@@ -92,6 +92,8 @@ EHBO, Beveiliging Jaarbeurs, 112 gebeld, Afd. HC Safety gebeld, Reiniging of ins
 | S | age_minutes | Derived |
 | T | priority_rank | Derived |
 | U | source_row | Internal (Form Responses row) |
+| V | latitude | No (web app only) |
+| W | longitude | No (web app only) |
 
 ## Legacy Form Responses mapping (cols A–H)
 
